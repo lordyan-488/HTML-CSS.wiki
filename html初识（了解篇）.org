@@ -1,0 +1,38 @@
+* HTML简介：
+** 简介：
+HTML是一种用来描述网页的语言，即超文本标记语言 (Hyper Text Markup Language)，是一种标记语言，标记语言是一套标记标签，标记标签类似于：
+#+BEGIN_QUOTE
+<html>
+<body>
+
+<h1>我的第一个标题</h1>
+
+<p>我的第一个段落。</p>
+
+</body>
+</html>
+#+END_QUOTE
+有开始标签和结束标签。
+** HTML编辑器：
+1. Adobe Dreamweaver
+1. Microsoft Expression Web
+1. CoffeeCup HTML Editor
+** HTML基础：
+HTML标题：
+#+BEGIN_QUOTE
+<h1></h1>
+<h2></h2>
+...
+#+END_QUOTE
+HTML段落：
+#+BEGIN_QUOTE
+<p></p>
+#+END_QUOTE
+HTML链接：
+#+BEGIN_QUOTE
+<a href="http://www.baidu.com">This is a link</a>
+#+END_QUOTE
+HTML 图像：
+#+BEGIN_QUOTE
+<img src="w3school.jpg" width="104" height="142" />
+#+END_QUOTE
